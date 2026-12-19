@@ -17,8 +17,11 @@
             align-items: center;
             justify-content: center;
             font-family: Arial, sans-serif;
-            background: radial-gradient(ellipse at top,
-                #15352e, #09111f 65%);
+            background: radial-gradient(
+                ellipse at top,
+                #15352e,
+                #09111f 65%
+            );
             color: white;
             padding: 24px;
         }
@@ -39,9 +42,22 @@
             color: #62e6ad;
         }
 
+        h2 {
+            font-size: 23px;
+        }
+
         p {
             color: #aebdcc;
             line-height: 1.7;
+        }
+
+        .notice {
+            background: #192b39;
+            border: 1px solid #304657;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 14px;
+            margin-top: 20px;
         }
 
         .button {
@@ -53,7 +69,7 @@
             border-radius: 12px;
             text-align: center;
             font-weight: bold;
-            margin-top: 28px;
+            margin-top: 24px;
         }
 
         .button:hover {
@@ -64,6 +80,16 @@
             margin-top: 28px;
             color: #8293a5;
             font-size: 13px;
+        }
+
+        @media (max-width: 480px) {
+            main {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
         }
     </style>
 </head>
@@ -83,17 +109,23 @@
 
         <p>
             Rivy Bot is currently in private testing.
-            Account connections are available only
-            to authorized testers.
+            Access is limited to authorized testers.
         </p>
 
+        <div class="notice">
+            The private dashboard is available while
+            the Rivy Bot workspace is running.
+        </div>
+
         <a class="button"
-   href="https://legendary-funicular-v6r7xwv5w9v92xxgw-3001.app.github.dev/app">
-    Open Rivy Bot
-</a>
+           href="https://legendary-funicular-v6r7xwv5w9v92xxgw-3001.app.github.dev/app">
+            Open Rivy Bot
+        </a>
 
         <footer>
-            Rivy Bot • A Rivinity project
+            Rivy Bot • A Rivinity project<br><br>
+            An independent project, not affiliated
+            with WhatsApp or Meta.
         </footer>
 
     </main>
